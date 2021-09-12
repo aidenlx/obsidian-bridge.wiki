@@ -1,1 +1,1 @@
-Welcome to the obsidian-bridge wiki!
+Not yet ready. 
